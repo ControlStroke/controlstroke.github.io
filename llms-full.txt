@@ -1,0 +1,278 @@
+# Control Stroke
+
+> Windows app for The Handy that follows the motion in a video, improvises and plays funscripts over Bluetooth. No connection key. All modes free for 7 days.
+
+Independent project, for adults (18+). The Handy is a trademark of Ohdoki AS. Intiface, Patreon and Windows are trademarks of their respective owners. These names are used only to describe compatibility. Control Stroke is an independent project and is not affiliated with, sponsored by or endorsed by them.
+
+## Main page
+
+# The Handy, moving with your screen
+
+Control Stroke is a Windows app for The Handy. It follows the motion in a video, improvises without one and plays funscripts, over Bluetooth and without a connection key.
+
+[Download for Windows](https://github.com/ControlStroke/releases/releases/latest) [See the price](https://controlstroke.github.io/#price)
+
+All modes are free for 7 days, with no account or card. Windows 10 or 11 (64-bit), firmware 4 or newer.
+
+### Screen Sync follows videos that have no script
+
+Choose the window with your video and press Play. The app watches the movement, listens to the sound for pace and depth, and moves the device in the same rhythm.
+
+#### Where it works well
+Long scenes with one clear movement. It picks up the rhythm within a few seconds, and you can slow it down, limit the depth or smooth it out.
+
+#### Where it doesn't
+Fast cuts are hard to follow. When the app loses the movement, it plays a generated rhythm until it finds it again. The video window has to stay open and not minimised.
+
+### Four more ways to play
+
+#### AI Improviser
+Makes up motion as it plays. Mark what you like and it adapts, with the profile kept on your PC. Scenarios such as Tease and Marathon change the speed and intensity as the session goes on.
+
+#### Funscript player
+Opens your .funscript files, with a video if you want one. Change the speed and stroke range as it plays. It works offline and stays free.
+
+#### Manual
+Ten patterns, from Classic to Random. Set the speed, the range and how much each stroke varies.
+
+#### Studio
+Builds a funscript from the motion shape, intensity curve and length you choose, or drafts one from a video file.
+
+### Getting started
+
+- Install the app
+Download it from GitHub. Windows will show a warning, because the installer isn't code-signed yet. [What to do](https://controlstroke.github.io/#windows-warning).
+
+- Turn on The Handy
+Switch it to Bluetooth mode with the Action button.
+
+- Press Connect
+The app finds the device nearby. After the first time it connects by itself.
+
+No luck? [What to check when The Handy won't connect](https://controlstroke.github.io/guides/the-handy-not-connecting-windows.html).
+
+### What it costs
+
+The 7 free days start the first time you connect a device, once per computer. Pro never starts by itself.
+
+|  | First 7 days | Free | Pro, €7.99 a month |
+|---|---|---|---|
+| Funscript player | Yes | Yes | Yes |
+| Screen Sync, AI Improviser, Manual, Studio | Yes | No | Yes |
+| Account | None | None | Patreon |
+
+[Get Pro on Patreon](https://www.patreon.com/ControlStroke). Patreon may add tax for your country.
+
+### Guides
+
+- [Can you use The Handy without a funscript?
+Three ways to get motion when nobody has scripted the video.](https://controlstroke.github.io/guides/the-handy-without-funscript.html)
+- [The Handy over Bluetooth on a PC, no connection key
+Connect straight to a Windows PC, and see when online mode suits you better.](https://controlstroke.github.io/guides/the-handy-bluetooth-pc.html)
+- [The Handy won't connect to Windows: what to check
+Check the mode, the light, the firmware and other apps.](https://controlstroke.github.io/guides/the-handy-not-connecting-windows.html)
+- [Funscript or Screen Sync: which to use
+A script is more accurate. Screen Sync works without one.](https://controlstroke.github.io/guides/funscript-or-screen-sync.html)
+
+### Questions
+
+#### Do I need a funscript?
+No. Screen Sync follows a video that has no script, AI Improviser needs no video, and Manual repeats a pattern. If you have scripts, the player opens them.
+
+#### Is my screen sent anywhere?
+No. Screen Sync works on the picture and sound on your PC and doesn't upload them.
+
+#### Why does Windows show a warning?
+The installer isn't code-signed yet, so SmartScreen doesn't recognise it. If you downloaded it from our GitHub page, choose More info, then Run anyway. The release notes list a SHA-256 checksum you can compare.
+
+#### Which devices work?
+The Handy with firmware 4 or newer, directly over Bluetooth. We have tested the first Handy (H01). Later models are meant to work, but we haven't tested them yet. Other linear devices can connect through Intiface Central, which we also haven't tested on real hardware.
+
+#### What does the app send over the internet?
+It checks GitHub for updates. When the free days start, it sends our server a one-way code made from your computer's ID, a random number and the app version. Pro sign-in goes through Patreon and our server, and the app contacts our server again to renew the licence. Your Patreon password and card details never reach us.
+
+#### How do I cancel Pro?
+On Patreon, at any time. If Pro isn't for you, message us on Patreon within 14 days of the first charge and we'll refund that payment.
+
+## Can you use The Handy without a funscript?
+
+URL: https://controlstroke.github.io/guides/the-handy-without-funscript.html
+Updated: 2026-12-28
+
+Yes. A funscript is only one way to tell The Handy how to move. Without one, a Windows app can follow the motion on your screen, make up motion as it goes, or repeat a pattern you pick.
+
+A .funscript file is a list of positions and times made for one particular video. If a script exists and it is a good one, use it. Many videos don't have one, and that is where these three options help. The names below are the ones used in Control Stroke.
+
+| Mode | Where the motion comes from | Good for |
+|---|---|---|
+| Screen Sync | The movement in a window or on the whole screen | A video without a script |
+| AI Improviser | Made up live, shaped by your settings and likes | A session without video |
+| Manual | One of ten patterns, from Classic to Random | Steady, predictable motion |
+
+### How do you follow a video without a script?
+
+Open the video in any player or browser, go to Screen Sync and press Play. Choose the window with the video. The device starts right away and settles into the rhythm of the picture within a few seconds.
+
+- Long scenes with one clear movement work best. Fast cuts are harder to follow.
+
+- Keep the video window open. If you minimise it, the motion stops.
+
+- When the app loses the movement, it plays a generated rhythm until it finds it again.
+
+- If you pause the video or the picture freezes, the motion stops.
+
+- If the motion feels jerky, raise Smoothing.
+
+The picture is analysed on your computer. It isn't uploaded.
+
+### What if there is no video at all?
+
+AI Improviser creates the motion while it plays. You set the speed, intensity and stroke range, and mark the parts you like or don't. The app keeps that profile on your PC. It also has scenarios, such as Tease and Marathon, that change the speed and intensity as the session goes on. You can record a session and save it as a funscript.
+
+Manual is simpler. Pick a pattern, set the speed and range, and it repeats until you stop it. Add some randomness if you don't want every stroke to be the same.
+
+### Is it as accurate as a script?
+
+No. A careful script was matched to the video by hand, stroke by stroke. Screen Sync reacts to what it sees, so it follows the rhythm and won't hit every stroke. [Funscript or Screen Sync](https://controlstroke.github.io/guides/funscript-or-screen-sync.html) compares the two.
+
+### What do you need?
+
+The Handy with firmware 4 or newer, and a PC with Windows 10 or 11 (64-bit) and Bluetooth. You don't need a connection key. [How the Bluetooth connection works](https://controlstroke.github.io/guides/the-handy-bluetooth-pc.html).
+
+## The Handy over Bluetooth on a PC, no connection key
+
+URL: https://controlstroke.github.io/guides/the-handy-bluetooth-pc.html
+Updated: 2026-12-28
+
+The Handy with firmware 4 or newer can connect straight to a Windows PC over Bluetooth. You put it in Bluetooth mode and press Connect in an app that supports it. No connection key and no Wi-Fi are involved.
+
+### What is the connection key for?
+
+The key belongs to the online mode. The Handy joins your Wi-Fi and registers with the maker's servers, and a website or app then finds it [by that key](https://intercom.help/ohdoki/en/articles/8213103-handy-1-modes). Over Bluetooth the PC talks to the device in the same room, so there is nothing to look up.
+
+|  | Bluetooth | Online mode |
+|---|---|---|
+| Connection key | Not needed | Needed |
+| Wi-Fi on the device | Not needed | Needed |
+| Distance | Near the PC | Anywhere with internet |
+| Good for | An app on your own PC | Websites and remote control |
+
+### How do you connect The Handy to a PC over Bluetooth?
+
+- Check that the firmware is version 4 or newer. Handy's help centre lists [ways to check it](https://intercom.help/ohdoki/en/articles/8210494-check-firmware-version).
+
+- Turn on Bluetooth in Windows.
+
+- Turn on The Handy and press its Action button until it is in Bluetooth mode. The light is steady blue on firmware 4.0.14 and newer, and green on earlier versions of firmware 4.
+
+- Open [Control Stroke](https://github.com/ControlStroke/releases/releases/latest) and press Connect. The app finds the device nearby.
+
+After the first time, the app connects on its own. If the link is lost for too long, the device stops and the app keeps trying to reconnect.
+
+### Do you need Intiface Central?
+
+Not for The Handy with firmware 4 or newer. Control Stroke also has an [Intiface Central](https://intiface.com/) connection, meant for older firmware and other linear devices. We haven't tested it on real hardware yet, so treat it as experimental. Use one route at a time, and close Intiface before you connect directly.
+
+### Does it work with every Handy?
+
+We have tested the direct connection on the first Handy (H01) with firmware 4. Later models with firmware 4 or newer are meant to work the same way, but we haven't had one to test. The 7 free days are a good way to check yours.
+
+### Does it work offline?
+
+The motion itself does not pass through the internet. The app goes online to check for updates, to start the 7 free days and to confirm a Pro subscription from time to time. The funscript player works offline.
+
+Having trouble? See [what to check when The Handy won't connect to Windows](https://controlstroke.github.io/guides/the-handy-not-connecting-windows.html).
+
+## The Handy won't connect to Windows: what to check
+
+URL: https://controlstroke.github.io/guides/the-handy-not-connecting-windows.html
+Updated: 2026-12-28
+
+Most often the device is in another mode, or another app already holds the connection. Put The Handy in Bluetooth mode, close Intiface Central and any phone app that uses it, then press Connect again.
+
+These steps are for a direct Bluetooth connection from a Windows app such as Control Stroke. Try them in order. The quickest come first.
+
+### 1. Is The Handy in Bluetooth mode?
+
+The Action button switches modes, and the light shows which one you are in. The colours changed within firmware 4, according to [Handy's help centre](https://intercom.help/ohdoki/en/articles/11751673-troubleshooting-connection-issues):
+
+| Mode | Firmware 4.0.14 and newer | Firmware 4.0.13 and older 4.x |
+|---|---|---|
+| Bluetooth | Blue | Green |
+| Bluetooth + Online | Blue and pink | Blue and pink |
+| Online | Pink | Pink |
+| Offline | Green | White |
+
+Choose plain Bluetooth. Pink alone means online mode, which uses Wi-Fi and a connection key.
+
+### 2. Is something else connected to it?
+
+Close Intiface Central, any other program that controls The Handy, and browser tabs with a Handy site. Check your phone too, because an app there may have connected first. Then try again.
+
+### 3. Is the firmware version 4 or newer?
+
+Direct Bluetooth in Control Stroke needs firmware 4. To check on the device, hold the Wi-Fi button until the light pattern changes. Alternating dark blue and pink means firmware 4. Solid dark blue means firmware 3. Handy's help centre also shows [where to find the exact version](https://intercom.help/ohdoki/en/articles/8210494-check-firmware-version).
+
+Update with Handy's own app and instructions. If you update [with the buttons on the device](https://intercom.help/ohdoki/en/articles/12610983-updating-your-handy-via-buttons), follow the steps exactly. Handy warns that a wrong button can leave it unusable.
+
+### 4. Is Bluetooth on in Windows?
+
+Open Settings, then Bluetooth & devices, and make sure the switch is on. On Windows 10 the page is under Devices. If there is no switch at all, the PC has no Bluetooth adapter or its driver isn't working.
+
+### 5. Is it close enough?
+
+Put The Handy next to the PC for the first connection. If you use a small USB Bluetooth adapter at the back of a desktop, move it to a front port or an extension cable.
+
+### 6. Restart The Handy and the app
+
+Turn The Handy off and on, set Bluetooth mode again and restart the app. If that doesn't help, turn Bluetooth off and on in Windows, or restart the PC.
+
+### What if you connect through Intiface Central?
+
+This route is for older firmware and other linear devices. Control Stroke's Intiface connection hasn't been tested on real hardware yet.
+
+- Open Intiface Central and press Start Server.
+
+- In Control Stroke, choose “Connect through Intiface Central instead” on the connection screen and keep the default address ws://127.0.0.1:12345.
+
+- If the device isn't found, press Search again.
+
+### Still not connecting?
+
+See whether The Handy connects over Bluetooth to Handy's own app. If it doesn't, the problem is probably in the device or its firmware, and Handy's support can help. If it does, [tell us on GitHub](https://github.com/ControlStroke/releases/issues). Include your Windows version, the firmware version, the colour of the light and the message the app shows. Issues are public, so leave out anything private.
+
+## Funscript or Screen Sync: which to use
+
+URL: https://controlstroke.github.io/guides/funscript-or-screen-sync.html
+Updated: 2026-12-28
+
+If a good funscript exists for your video, use it, because it is more accurate. If there isn't one, use Screen Sync, which follows the motion in the video window as it plays.
+
+|  | Funscript | Screen Sync |
+|---|---|---|
+| Motion comes from | A file made for that video | The picture, live |
+| Accuracy | As good as the script | Follows the rhythm, not each stroke |
+| Preparation | Find a script for your version of the video | Choose the window |
+| Fast cuts | Handled by the script | Weak spot |
+| Streams and websites | Needs a matching script | Works if the window can be captured |
+| In Control Stroke | Free | 7 days free, then Pro |
+
+### When is a funscript better?
+
+Use a script when the video has one and you have the same version of the video. A script knows what comes next, so it handles pauses, changes of pace and cuts. If your copy has a different intro or was edited, the script will drift away from the picture.
+
+In Control Stroke, open the .funscript file and add the video if you want them to play together. You can change the playback speed and limit the stroke range without editing the file.
+
+### When is Screen Sync better?
+
+Use it when there is no script. It watches a window or the whole screen, finds the main movement and turns it into strokes. Sound from the computer helps it judge pace and depth.
+
+It does well with long scenes where one movement is clear. It struggles with quick editing, a moving camera or several people moving at once. When it loses the movement, it plays a generated rhythm until it finds it again. The window has to stay open, because minimising it stops the motion.
+
+### Can you make a script yourself?
+
+Yes. Studio in Control Stroke can draft a funscript from a video file. It is a draft, so expect to adjust it. Studio can also build a script from the motion shape, intensity curve and length you choose, without any video.
+
+### Which one should you try first?
+
+Look for a script first. If you don't find one, start Screen Sync on a long scene without many cuts, and give it a few seconds to pick up the rhythm. If you don't want to follow a video at all, [there are two more ways without a script](https://controlstroke.github.io/guides/the-handy-without-funscript.html).

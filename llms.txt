@@ -1,0 +1,19 @@
+# Control Stroke
+
+> Windows app for The Handy that follows the motion in a video, improvises and plays funscripts over Bluetooth. No connection key. All modes free for 7 days.
+
+Independent project, for adults (18+). The Handy is a trademark of Ohdoki AS. Intiface, Patreon and Windows are trademarks of their respective owners. These names are used only to describe compatibility. Control Stroke is an independent project and is not affiliated with, sponsored by or endorsed by them.
+
+## Pages
+
+- [Main page](https://controlstroke.github.io/): modes, price, requirements, questions
+- [Can you use The Handy without a funscript?](https://controlstroke.github.io/guides/the-handy-without-funscript.html): Yes. Three ways to run The Handy from a PC when a video has no script: follow the screen, let the app improvise, or pick a pattern.
+- [The Handy over Bluetooth on a PC, no connection key](https://controlstroke.github.io/guides/the-handy-bluetooth-pc.html): How to connect The Handy to a Windows PC over Bluetooth, without a connection key or Wi-Fi, and when the online mode is the better choice.
+- [The Handy won't connect to Windows: what to check](https://controlstroke.github.io/guides/the-handy-not-connecting-windows.html): The Handy won't connect to your Windows PC over Bluetooth? Check the mode, the light colour, the firmware and which app already holds the connection.
+- [Funscript or Screen Sync: which to use](https://controlstroke.github.io/guides/funscript-or-screen-sync.html): A funscript is more accurate. Screen Sync works on videos that have no script. A plain comparison for The Handy, with the limits of each.
+
+## Links
+
+- [Download](https://github.com/ControlStroke/releases/releases/latest)
+- [Pro on Patreon](https://www.patreon.com/ControlStroke)
+- [Privacy](https://github.com/ControlStroke/releases/blob/main/PRIVACY.md)
