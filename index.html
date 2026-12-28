@@ -22,6 +22,8 @@
 <link rel="preload" href="./assets/fonts/manrope-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="./assets/fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./styles.css">
+<script src="./demo.js" defer></script>
+<noscript><style>.demo{display:none}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -32,10 +34,23 @@
 <main id="main">
 
 <div class="wrap hero">
+<div class="split"><div>
 <h1>The Handy, moving with your screen</h1>
 <p class="lead">Control Stroke is a Windows app for The Handy. It follows the motion in a video, improvises without one and plays funscripts, over Bluetooth and without a connection key.</p>
 <div class="actions"><a class="btn" href="https://github.com/ControlStroke/releases/releases/latest">Download for Windows</a><a href="#price">See the price</a></div>
 <p class="fine">All modes are free for 7 days, with no account or card. Windows 10 or 11 (64-bit), firmware 4 or newer.</p>
+</div>
+<figure class="demo" aria-label="Motion demo">
+<canvas role="img" aria-label="A moving graph of the stroke position, with a marker that follows it"></canvas>
+<div class="chips" role="group" aria-label="Pattern"><button type="button" data-mode="wave" aria-pressed="true">Wave</button><button type="button" data-mode="tease" aria-pressed="false">Tease</button><button type="button" data-mode="surge" aria-pressed="false">Surge</button><button type="button" data-mode="random" aria-pressed="false">Random</button>
+<button type="button" class="play on" data-play aria-label="Pause the demo"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button></div>
+<div class="knobs">
+<div><span>Speed <output data-speed-out>×1.0</output></span><input type="range" data-speed min="0.4" max="2" step="0.1" value="1" aria-label="Speed"></div>
+<div role="group" aria-label="Stroke range"><span>Stroke range <output data-range-out>0–100%</output></span><div class="dual"><input type="range" data-low min="0" max="100" value="0" aria-label="Lowest point"><input type="range" data-high min="0" max="100" value="100" aria-label="Highest point"></div></div>
+</div>
+<figcaption>Simplified versions of four Manual patterns. This is a drawing of the motion and doesn’t connect to a device.</figcaption>
+</figure>
+</div>
 <figure class="shot"><img src="./assets/img/control-stroke-screen-sync.webp" srcset="./assets/img/control-stroke-screen-sync-804.webp 804w, ./assets/img/control-stroke-screen-sync.webp 1608w" sizes="(max-width: 1160px) 100vw, 1120px" width="1608" height="1102" alt="Control Stroke with Screen Sync following the screen, with speed, strength, improvisation, smoothing and stroke range controls" fetchpriority="high"></figure>
 </div>
 

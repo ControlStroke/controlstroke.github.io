@@ -44,6 +44,30 @@ code{font:500 .9em/1 Consolas,ui-monospace,monospace;background:var(--inset);pad
 .hero{padding-block:clamp(36px,6vw,72px) 0}
 .hero h1{max-width:16ch}
 .hero .lead{margin:22px 0 28px;max-width:60ch;font-size:clamp(18px,2vw,21px);color:var(--muted)}
+.split{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:56px;align-items:center}
+.split h1{font-size:clamp(36px,5vw,58px)}
+.demo{margin:0;padding:16px;background:var(--panel);border-radius:18px}
+.demo canvas{display:block;width:100%;height:230px;background:var(--bg);border-radius:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button{height:40px;padding:0 14px;border:0;border-radius:10px;background:var(--inset);color:var(--text);font:600 15px/1 Manrope,"Segoe UI",sans-serif;cursor:pointer}
+.chips button:hover{background:#363636}
+.chips button[aria-pressed=true]{background:#14323b;color:var(--accent-hover)}
+.chips .play{display:grid;place-items:center;width:48px;padding:0;margin-left:auto;background:var(--accent);color:var(--on-accent)}
+.chips .play:hover{background:var(--accent-hover)}
+.play .i-pause,.play.on .i-play{display:none}
+.play.on .i-pause{display:inline}
+.knobs{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px;font-size:15px;color:var(--muted)}
+.knobs span{display:flex;justify-content:space-between;white-space:nowrap}
+.knobs output{color:var(--text);font-variant-numeric:tabular-nums}
+.demo input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:28px;margin:0;background:linear-gradient(90deg,var(--accent) var(--b,40%),#3d3d3d var(--b,40%)) center/100% 4px no-repeat;cursor:pointer}
+.demo input::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--accent);pointer-events:auto}
+.demo input::-moz-range-thumb{width:18px;height:18px;border:0;border-radius:50%;background:var(--accent);pointer-events:auto}
+.dual{position:relative;height:28px;background:linear-gradient(90deg,#3d3d3d var(--a,0%),var(--accent) var(--a,0%) var(--b,100%),#3d3d3d var(--b,100%)) center/100% 4px no-repeat}
+.dual input{position:absolute;inset:0;background:none;pointer-events:none}
+.demo input:focus-visible{outline:0}
+.demo input:focus-visible::-webkit-slider-thumb{outline:2px solid var(--text);outline-offset:2px}
+.demo input:focus-visible::-moz-range-thumb{outline:2px solid var(--text);outline-offset:2px}
+.demo figcaption{padding:12px 0 0;font-size:14px;line-height:1.5}
 .hero .fine{margin-top:18px;color:var(--muted);font-size:15px}
 .shot{margin:0;background:var(--panel);border-radius:18px;overflow:hidden}
 .shot img{width:100%}
@@ -114,8 +138,20 @@ footer nav a:hover{color:var(--text)}
 footer p{max-width:88ch}
 footer p+p{margin-top:10px}
 
+@media (max-width:900px){
+  .split{grid-template-columns:1fr;gap:40px}
+}
 @media (max-width:760px){
-  .pair,.modes,.faq,.steps{grid-template-columns:1fr}
+  .pair,.modes,.faq,.steps,.knobs{grid-template-columns:1fr}
+  .knobs{gap:12px}
+  .chips{flex-wrap:nowrap;gap:6px}
+  .chips button{flex:1 1 auto;padding:0 4px;font-size:14px}
+  .chips .play{flex:0 0 44px;padding:0}
+}
+@media (max-width:350px){
+  .chips{flex-wrap:wrap}
+}
+@media (max-width:760px){
   .guides a{grid-template-columns:1fr}
   .top{gap:18px}
   .top .wide{display:none}
