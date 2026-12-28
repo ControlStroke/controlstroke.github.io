@@ -131,9 +131,35 @@ article .shot{margin-top:32px}
 .related .guides a{display:block;padding:16px 0}
 .related .guides a strong{font-size:17px}
 
+.feedback form{margin-top:32px;display:grid;gap:26px}
+.feedback fieldset{margin:0;padding:0;border:0;min-width:0}
+.feedback legend,.field label{padding:0;font-weight:600}
+.field label span,.hint{color:var(--muted);font-weight:500}
+.hint{font-size:15px}
+.kinds{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.kinds label{position:relative;cursor:pointer}
+.kinds input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.kinds span{display:block;padding:9px 16px;border-radius:10px;background:var(--inset);font-weight:600;font-size:15px}
+.kinds label:hover span{background:#363636}
+.kinds input:checked+span{background:#14323b;color:var(--accent-hover)}
+.kinds input:focus-visible+span{outline:2px solid var(--text);outline-offset:2px}
+.field input,.field textarea{display:block;width:100%;margin-top:10px;padding:12px 14px;border:1px solid #777;border-radius:12px;background:var(--panel);color:var(--text);font:inherit}
+.field textarea{min-height:150px;resize:vertical}
+.field input:focus-visible,.field textarea:focus-visible{outline:2px solid var(--accent);outline-offset:0;border-radius:12px;border-color:transparent}
+.trap{position:absolute;left:-9999px}
+.feedback .btn{justify-self:start;border:0;font:800 17px/1.4 Manrope,"Segoe UI",sans-serif;cursor:pointer}
+.feedback .btn:disabled{background:#3d3d3d;color:var(--muted);cursor:default}
+.status:empty{display:none}
+.status{color:#ffb4a8}
+.sent{margin-top:32px;padding:26px 28px 28px;background:var(--panel);border-radius:18px}
+.sent:focus{outline:0}
+.sent[hidden]{display:none}
+article .sent h2{margin:0 0 10px;font-size:24px}
+.other{margin-top:32px;color:var(--muted)}
+
 footer{margin-top:clamp(72px,10vw,120px);border-top:1px solid var(--line);padding-block:32px 48px;color:var(--muted);font-size:14px}
 footer nav{display:flex;flex-wrap:wrap;gap:10px 24px;margin-bottom:20px}
-footer nav a{color:var(--muted);font-weight:600;font-size:15px}
+footer nav a{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-weight:600;font-size:15px}
 footer nav a:hover{color:var(--text)}
 footer p{max-width:88ch}
 footer p+p{margin-top:10px}
@@ -163,4 +189,11 @@ footer p+p{margin-top:10px}
   .stack tbody th{margin-bottom:8px;font-size:17px}
   .stack td+td{margin-top:6px}
   .stack td::before{content:attr(data-l) ": ";color:var(--text);font-weight:600}
+}
+@media (max-width:350px){
+  .top{gap:12px}
+  .top nav{gap:12px}
+  .top nav a{font-size:14px}
+  .brand{gap:6px;font-size:15px}
+  .brand img{width:26px;height:26px}
 }

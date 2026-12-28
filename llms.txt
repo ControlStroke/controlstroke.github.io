@@ -16,4 +16,5 @@ Independent project, for adults (18+). The Handy is a trademark of Ohdoki AS. In
 
 - [Download](https://github.com/ControlStroke/releases/releases/latest)
 - [Pro on Patreon](https://www.patreon.com/ControlStroke)
+- [Send feedback](https://controlstroke.github.io/feedback.html)
 - [Privacy](https://github.com/ControlStroke/releases/blob/main/PRIVACY.md)

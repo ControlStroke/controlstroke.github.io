@@ -239,7 +239,7 @@ This route is for older firmware and other linear devices. Control Stroke's Inti
 
 ### Still not connecting?
 
-See whether The Handy connects over Bluetooth to Handy's own app. If it doesn't, the problem is probably in the device or its firmware, and Handy's support can help. If it does, [tell us on GitHub](https://github.com/ControlStroke/releases/issues). Include your Windows version, the firmware version, the colour of the light and the message the app shows. Issues are public, so leave out anything private.
+See whether The Handy connects over Bluetooth to Handy's own app. If it doesn't, the problem is probably in the device or its firmware, and Handy's support can help. If it does, [send us a message](https://controlstroke.github.io/feedback.html). Include your Windows version, the firmware version, the colour of the light and the message the app shows.
 
 ## Funscript or Screen Sync: which to use
 
