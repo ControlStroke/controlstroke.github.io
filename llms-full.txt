@@ -65,8 +65,14 @@ The 7 free days start the first time you connect a device, once per computer. Pr
 
 ### Guides
 
+- [PC apps for The Handy: what works on Windows
+The maker's web player, three open-source programs and our app, side by side.](https://controlstroke.github.io/guides/the-handy-pc-app.html)
+- [How to play funscripts on Windows without internet
+Players that work over Bluetooth, the steps, and what to do when the timing is off.](https://controlstroke.github.io/guides/play-funscripts-windows-offline.html)
 - [Can you use The Handy without a funscript?
 Three ways to get motion when nobody has scripted the video.](https://controlstroke.github.io/guides/the-handy-without-funscript.html)
+- [Can AI control The Handy?
+What AI Improviser decides, what you decide, and what it can't do.](https://controlstroke.github.io/guides/the-handy-ai-control.html)
 - [The Handy over Bluetooth on a PC, no connection key
 Connect straight to a Windows PC, and see when online mode suits you better.](https://controlstroke.github.io/guides/the-handy-bluetooth-pc.html)
 - [The Handy won't connect to Windows: what to check
@@ -75,6 +81,9 @@ Check the mode, the light, the firmware and other apps.](https://controlstroke.g
 A script is more accurate. Screen Sync works without one.](https://controlstroke.github.io/guides/funscript-or-screen-sync.html)
 
 ### Questions
+
+#### Is this the official app for The Handy?
+No. Control Stroke is an independent Windows app. Our [guide to PC apps for The Handy](https://controlstroke.github.io/guides/the-handy-pc-app.html) compares it with the maker's web player and three open-source programs.
 
 #### Do I need a funscript?
 No. Screen Sync follows a video that has no script, AI Improviser needs no video, and Manual repeats a pattern. If you have scripts, the player opens them.
@@ -88,11 +97,113 @@ The installer isn't code-signed yet, so SmartScreen doesn't recognise it. If you
 #### Which devices work?
 The Handy with firmware 4 or newer, directly over Bluetooth. We have tested the first Handy (H01). Later models are meant to work, but we haven't tested them yet. Other linear devices can connect through Intiface Central, which we also haven't tested on real hardware.
 
+#### Does it work without internet?
+Yes, the funscript player does. The Handy connects over Bluetooth, and your scripts and videos open from your disk. [How to play funscripts offline](https://controlstroke.github.io/guides/play-funscripts-windows-offline.html).
+
 #### What does the app send over the internet?
 It checks GitHub for updates. When the free days start, it sends our server a one-way code made from your computer's ID, a random number and the app version. Pro sign-in goes through Patreon and our server, and the app contacts our server again to renew the licence. Your Patreon password and card details never reach us.
 
 #### How do I cancel Pro?
 On Patreon, at any time. If Pro isn't for you, message us on Patreon within 14 days of the first charge and we'll refund that payment.
+
+## PC apps for The Handy: what works on Windows
+
+URL: https://controlstroke.github.io/guides/the-handy-pc-app.html
+Updated: 2026-12-28
+
+To run The Handy from a Windows PC, open the maker's video player in a browser and connect with a key, or install a separate program. Syncopathy, MultiFunPlayer, ScriptPlayer and Control Stroke are four such programs.
+
+We make Control Stroke. The other rows come from each project's own page, read on 28 December 2026. “Not stated” means the page doesn't say.
+
+| Option | What it does | How it reaches The Handy | Price |
+|---|---|---|---|
+| [Maker's video player](https://intercom.help/ohdoki/en/articles/9893813) | Plays your video with a matching funscript in the browser | Connection key | Not stated |
+| [Syncopathy](https://github.com/ofs69/syncopathy) | Video and funscript player for Windows, macOS and Linux | Bluetooth | Free, open source |
+| [MultiFunPlayer](https://github.com/Yoooi0/MultiFunPlayer) | Reads funscripts and follows an outside video player such as VLC, MPV or DeoVR | Not stated; The Handy output is marked experimental | Open source (MIT); price not stated |
+| [ScriptPlayer](https://github.com/FredTungsten/ScriptPlayer) | Video player that moves the device with a script | Not stated; there is a pre-release for firmware 4 | Open source (GPL-3.0); price not stated |
+| Control Stroke (ours) | Plays funscripts, follows the screen, improvises, repeats patterns | Bluetooth, firmware 4 or newer | Player free; other modes €7.99 a month after 7 free days |
+
+### Which one fits what you want to do?
+
+- You have videos with matching scripts. All five work with funscripts; check in the table how each one connects. Syncopathy keeps the video and the script in one window.
+
+- You already use DeoVR, VLC or MPV. MultiFunPlayer follows it and moves the device from a funscript.
+
+- Your video has no script. Screen Sync in Control Stroke follows the movement in the video window. A good script will be more exact.
+
+- No video at all. AI Improviser and Manual in Control Stroke make the motion themselves.
+
+- You don't want to install anything. Use the maker's player in your browser.
+
+### Do you need a connection key?
+
+Not over Bluetooth. The maker's help page says the [connection key](https://intercom.help/ohdoki/en/articles/8212628) is for a device in Wi-Fi mode used with an online service, and that anyone who has the key can control the device. Control Stroke connects over Bluetooth, so it doesn't ask for one.
+
+### What does the PC need?
+
+For Control Stroke: Windows 10 or 11 (64-bit), Bluetooth, and The Handy with firmware 4 or newer. MultiFunPlayer asks you to install the .NET 8 Desktop Runtime and Visual C++ 2019 first. For the others, check the project page.
+
+### How do you set up Control Stroke?
+
+- Download the app from [GitHub](https://github.com/ControlStroke/releases/releases/latest) and open it. Windows may show a warning; [here is why](https://controlstroke.github.io/#windows-warning).
+
+- Switch The Handy to Bluetooth mode.
+
+- Connect in the app, choose a mode and press Play.
+
+The connection has [its own guide](https://controlstroke.github.io/guides/the-handy-bluetooth-pc.html). We have tested the app on the original Handy. We haven't tested it on later models.
+
+## How to play funscripts on Windows without internet
+
+URL: https://controlstroke.github.io/guides/play-funscripts-windows-offline.html
+Updated: 2026-12-28
+
+Use a player that connects to The Handy over Bluetooth and opens files from your disk. Control Stroke and Syncopathy both do this on Windows. Once the player, the script and the video are on your PC, playback doesn't need Wi-Fi, a connection key or an internet connection.
+
+A .funscript file holds positions and times. The player reads it and sends the moves to the device, with the video if you add one.
+
+### Which Windows players work offline?
+
+| Player | Connection to The Handy | Works offline | Video |
+|---|---|---|---|
+| Control Stroke (ours) | Bluetooth, firmware 4 or newer | Yes, the funscript player | Optional, in the app |
+| [Syncopathy](https://github.com/ofs69/syncopathy) | Bluetooth | Yes, described as an offline player | Built in |
+| [MultiFunPlayer](https://github.com/Yoooi0/MultiFunPlayer) | Not stated | Not stated | Follows an outside player |
+| [ScriptPlayer](https://github.com/FredTungsten/ScriptPlayer) | Not stated | Not stated | Built in |
+
+We make Control Stroke. The other rows come from each project's page, read on 28 December 2026. The three other players are open source. In Control Stroke the funscript player is free, and the other modes are paid after a 7-day trial.
+
+### How do you play a funscript in Control Stroke?
+
+- Switch The Handy to Bluetooth mode and connect it in the app.
+
+- Go to Funscript, press Open files and choose the .funscript file.
+
+- Optional: press Add video and choose the video to watch along.
+
+- Set the stroke range. Start narrow if you haven't tried the script before.
+
+- Press Play, or the space bar.
+
+### What if the script and the video are out of step?
+
+If the gap stays the same all the way through, change “Delay against the video” until they line up. It covers up to half a second either way. If the gap grows or jumps, your video may be a different cut from the one the script was made for. Look for the matching version, because a delay can't fix that.
+
+### Can you change a script that feels too fast or too deep?
+
+Yes, while it plays. The speed goes from 0.05× to 2×. The stroke range limits how far the device moves, and you can flip the direction. Smooth eases in and out of each turn; Linear keeps a steady speed from one point to the next.
+
+### Where does the script collection live?
+
+On your PC. Control Stroke keeps a copy of the scripts you open, so you can search them by name and open them again. They aren't uploaded.
+
+### When does the app go online?
+
+To check for updates, to start the 7-day trial, and to confirm a Pro membership from time to time. None of that is needed to play a script.
+
+### What if you don't have a script?
+
+Studio, one of the paid modes in Control Stroke, can draft one from a video file on your PC, up to 60 minutes long. Expect to correct the draft. You can also skip the script and [run The Handy without one](https://controlstroke.github.io/guides/the-handy-without-funscript.html).
 
 ## Can you use The Handy without a funscript?
 
@@ -101,7 +212,7 @@ Updated: 2026-12-28
 
 Yes. A funscript is only one way to tell The Handy how to move. Without one, a Windows app can follow the motion on your screen, make up motion as it goes, or repeat a pattern you pick.
 
-A .funscript file is a list of positions and times made for one particular video. If a script exists and it is a good one, use it. Many videos don't have one, and that is where these three options help. The names below are the ones used in Control Stroke.
+A .funscript file is a list of positions and times made for one particular video. If a script exists and it is a good one, use it. Many videos don't have one, and these three options cover those. The names below are the ones used in Control Stroke.
 
 | Mode | Where the motion comes from | Good for |
 |---|---|---|
@@ -109,7 +220,7 @@ A .funscript file is a list of positions and times made for one particular video
 | AI Improviser | Made up live, shaped by your settings and likes | A session without video |
 | Manual | One of ten patterns, from Classic to Random | Steady, predictable motion |
 
-### How do you follow a video without a script?
+### How do you sync The Handy to a video that has no script?
 
 Open the video in any player or browser, go to Screen Sync and press Play. Choose the window with the video. The device starts right away and settles into the rhythm of the picture within a few seconds.
 
@@ -127,17 +238,61 @@ The picture is analysed on your computer. It isn't uploaded.
 
 ### What if there is no video at all?
 
-AI Improviser creates the motion while it plays. You set the speed, intensity and stroke range, and mark the parts you like or don't. The app keeps that profile on your PC. It also has scenarios, such as Tease and Marathon, that change the speed and intensity as the session goes on. You can record a session and save it as a funscript.
+[AI Improviser](https://controlstroke.github.io/guides/the-handy-ai-control.html) creates the motion while it plays. You set the speed, intensity and stroke range, and mark the parts you like or don't. The app keeps that profile on your PC. It also has scenarios, such as Tease and Marathon, that change the speed and intensity as the session goes on. You can record a session and save it as a funscript.
 
 Manual is simpler. Pick a pattern, set the speed and range, and it repeats until you stop it. Add some randomness if you don't want every stroke to be the same.
 
 ### Is it as accurate as a script?
 
-No. A careful script was matched to the video by hand, stroke by stroke. Screen Sync reacts to what it sees, so it follows the rhythm and won't hit every stroke. [Funscript or Screen Sync](https://controlstroke.github.io/guides/funscript-or-screen-sync.html) compares the two.
+No. A script made for your video can match it stroke by stroke. Screen Sync reacts to what it sees, so it follows the rhythm and won't hit every stroke. [Funscript or Screen Sync](https://controlstroke.github.io/guides/funscript-or-screen-sync.html) compares the two.
 
 ### What do you need?
 
 The Handy with firmware 4 or newer, and a PC with Windows 10 or 11 (64-bit) and Bluetooth. You don't need a connection key. [How the Bluetooth connection works](https://controlstroke.github.io/guides/the-handy-bluetooth-pc.html).
+
+## Can AI control The Handy?
+
+URL: https://controlstroke.github.io/guides/the-handy-ai-control.html
+Updated: 2026-12-28
+
+Yes. In Control Stroke, a Windows app we make, a mode called AI Improviser creates the motion while it plays and sends it to The Handy over Bluetooth. You set the limits and say what you like. It needs no video and no script, and the motion is generated on your PC.
+
+### What does the AI decide, and what do you decide?
+
+| Setting | You choose | The app does |
+|---|---|---|
+| Speed | 30 to 300 strokes a minute | Uses it as the base pace |
+| Intensity | How deep the strokes go | Keeps the depth close to that |
+| Stroke range | The top and bottom limits | Stays inside them |
+| Drift | How far it may wander, 0 to 100 | Every 20 to 40 seconds, shifts speed and depth away from your settings; at 0 it leaves them alone |
+| Scenario | Free, Tease, Waves, To the peak or Marathon | Free has no plan; the others change speed, depth and drift over 5 to 30 minutes |
+| More like this / Not this | Press either while it plays | Leans towards what you liked |
+
+### How is it different from random strokes?
+
+The maker's [Random Stroker](https://intercom.help/ohdoki/en/articles/10684483), for firmware 4, plays random strokes within the speed and range you set, and has presets. Try it if variety is all you want. AI Improviser also takes your likes into account and can build a session up or down with a scenario.
+
+### Can AI follow a video?
+
+That is Screen Sync, a different mode. In Control Stroke it watches the video window and turns the main movement into strokes. It handles long scenes with one clear movement best and struggles with fast cuts. [How to use it without a script](https://controlstroke.github.io/guides/the-handy-without-funscript.html).
+
+### What can't it do?
+
+- It can't sense your body: it works from your settings and the buttons you press.
+
+- There is no chat or voice control.
+
+### Is anything sent to a server?
+
+Your likes and the motion stay on your PC. The app goes online to check for updates, start the trial and confirm a Pro membership.
+
+### Can you keep a session you liked?
+
+Yes. Record it, then save it as a .funscript file or open it in Studio to edit. You can play it again later in the free funscript player.
+
+### What does it cost?
+
+AI Improviser is free for 7 days from the first time you connect a device. After that it is part of Pro, €7.99 a month. You need Windows 10 or 11 (64-bit) and The Handy with firmware 4 or newer.
 
 ## The Handy over Bluetooth on a PC, no connection key
 
