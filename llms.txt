@@ -1,12 +1,12 @@
 # Control Stroke
 
-> Windows app for The Handy that follows the motion in a video, improvises and plays funscripts over Bluetooth. No connection key. All modes free for 7 days.
+> App for The Handy on Windows and Android: follows video motion, improvises and plays funscripts over Bluetooth. All modes free for 7 days.
 
-Independent project, for adults (18+). The Handy is a trademark of Ohdoki AS. Intiface, Patreon and Windows are trademarks of their respective owners. These names are used only to describe compatibility. Control Stroke is an independent project and is not affiliated with, sponsored by or endorsed by them.
+Independent project, for adults (18+). The Handy is a trademark of Ohdoki AS. Android is a trademark of Google LLC. Intiface, Patreon and Windows are trademarks of their respective owners. These names are used only to describe compatibility. Control Stroke is an independent project and is not affiliated with, sponsored by or endorsed by them.
 
 ## Key facts
 
-- Runs on Windows 10 or 11 (64-bit) with Bluetooth
+- Runs on Windows 10 or 11 (64-bit) with Bluetooth, and on Android 8.0 or newer (beta)
 - Works with The Handy, firmware 4 or newer; tested on the first Handy (H01)
 - Connects over Bluetooth, without a connection key
 - Modes: Screen Sync, AI Improviser, funscript player, Manual, Studio
