@@ -4,6 +4,14 @@
 
 Independent project, for adults (18+). The Handy is a trademark of Ohdoki AS. Intiface, Patreon and Windows are trademarks of their respective owners. These names are used only to describe compatibility. Control Stroke is an independent project and is not affiliated with, sponsored by or endorsed by them.
 
+## Key facts
+
+- Runs on Windows 10 or 11 (64-bit) with Bluetooth
+- Works with The Handy, firmware 4 or newer; tested on the first Handy (H01)
+- Connects over Bluetooth, without a connection key
+- Modes: Screen Sync, AI Improviser, funscript player, Manual, Studio
+- Price: the funscript player is free; the other modes are €7.99 a month after 7 free days (checked 30 December 2026)
+
 ## Pages
 
 - [Main page](https://controlstroke.github.io/): modes, price, requirements, questions

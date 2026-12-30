@@ -61,7 +61,7 @@ The 7 free days start the first time you connect a device, once per computer. Pr
 | Screen Sync, AI Improviser, Manual, Studio | Yes | No | Yes |
 | Account | None | None | Patreon |
 
-[Get Pro on Patreon](https://www.patreon.com/ControlStroke). Patreon may add tax for your country.
+[Get Pro on Patreon](https://www.patreon.com/ControlStroke). Patreon may add tax for your country. Price checked on 30 December 2026.
 
 ### Guides
 
@@ -109,39 +109,52 @@ On Patreon, at any time. If Pro isn't for you, message us on Patreon within 14 d
 ## PC apps for The Handy: what works on Windows
 
 URL: https://controlstroke.github.io/guides/the-handy-pc-app.html
-Updated: 2026-12-28
+Updated: 2026-12-30
 
 To run The Handy from a Windows PC, open the maker's video player in a browser and connect with a key, or install a separate program. Syncopathy, MultiFunPlayer, ScriptPlayer and Control Stroke are four such programs.
 
-We make Control Stroke. The other rows come from each project's own page, read on 28 December 2026. “Not stated” means the page doesn't say.
+We make Control Stroke. The other rows come from the maker's help page and each project's own page, read on 30 December 2026. “Not stated” means the page doesn't say.
 
 | Option | What it does | How it reaches The Handy | Price |
 |---|---|---|---|
-| [Maker's video player](https://intercom.help/ohdoki/en/articles/9893813) | Plays your video with a matching funscript in the browser | Connection key | Not stated |
-| [Syncopathy](https://github.com/ofs69/syncopathy) | Video and funscript player for Windows, macOS and Linux | Bluetooth | Free, open source |
+| [Maker's video player](https://intercom.help/ohdoki/en/articles/9893813-how-to-use-the-video-player) | Plays your video with a matching funscript in the browser | Connection key | Not stated |
+| [Syncopathy](https://github.com/ofs69/syncopathy) | Video and funscript player for Windows, macOS and Linux | Bluetooth, Handy Web API or, as an experiment, the local network; firmware 4.4 or newer | Open source (GPL-3.0); price not stated |
 | [MultiFunPlayer](https://github.com/Yoooi0/MultiFunPlayer) | Reads funscripts and follows an outside video player such as VLC, MPV or DeoVR | Not stated; The Handy output is marked experimental | Open source (MIT); price not stated |
 | [ScriptPlayer](https://github.com/FredTungsten/ScriptPlayer) | Video player that moves the device with a script | Not stated; there is a pre-release for firmware 4 | Open source (GPL-3.0); price not stated |
 | Control Stroke (ours) | Plays funscripts, follows the screen, improvises, repeats patterns | Bluetooth, firmware 4 or newer | Player free; other modes €7.99 a month after 7 free days |
 
 ### Which one fits what you want to do?
 
-- You have videos with matching scripts. All five work with funscripts; check in the table how each one connects. Syncopathy keeps the video and the script in one window.
+- You have videos with matching scripts.
+ All five work with funscripts. Syncopathy syncs the script to your video and has a media library.
 
-- You already use DeoVR, VLC or MPV. MultiFunPlayer follows it and moves the device from a funscript.
+- You already use DeoVR, VLC or MPV.
+ MultiFunPlayer follows it and moves the device from a funscript.
 
-- Your video has no script. Screen Sync in Control Stroke follows the movement in the video window. A good script will be more exact.
+- Your video has no script.
+ Screen Sync in Control Stroke follows the movement in the video window. A good script will be more exact.
 
-- No video at all. AI Improviser and Manual in Control Stroke make the motion themselves.
+- No video at all.
+ In Control Stroke, AI Improviser makes up the motion as it goes, and Manual repeats a pattern you choose.
 
-- You don't want to install anything. Use the maker's player in your browser.
+- You don't want to install anything.
+ Use the maker's player in your browser.
 
 ### Do you need a connection key?
 
-Not over Bluetooth. The maker's help page says the [connection key](https://intercom.help/ohdoki/en/articles/8212628) is for a device in Wi-Fi mode used with an online service, and that anyone who has the key can control the device. Control Stroke connects over Bluetooth, so it doesn't ask for one.
+Not over Bluetooth. The maker's help page says the [connection key](https://intercom.help/ohdoki/en/articles/8212628-finding-your-connection-key) is for a device in Wi-Fi mode used with an online service, and that anyone who has the key can control the device. Control Stroke connects over Bluetooth, so it doesn't ask for one.
+
+### Which options work without internet?
+
+Two that we know of: Syncopathy and the funscript player in Control Stroke. Syncopathy's page calls it an offline Bluetooth script player, and Control Stroke plays scripts and videos from your disk over Bluetooth. The maker's player is a web page. The pages for MultiFunPlayer and ScriptPlayer don't say. The steps are in [how to play funscripts on Windows without internet](https://controlstroke.github.io/guides/play-funscripts-windows-offline.html).
+
+### How do you check the firmware version?
+
+Hold the Wi-Fi button until the light pattern changes. Firmware 4 alternates dark blue and pink, and firmware 3 shows solid dark blue. For the exact number, open the Handy Onboarding app, then the menu, Info, Firmware. The maker describes both ways on its [firmware page](https://intercom.help/ohdoki/en/articles/8210494-check-firmware-version). Control Stroke needs firmware 4 or newer. The ScriptPlayer pre-release asks for firmware 4. Syncopathy has required firmware 4.4 or newer since version 1.8.0.
 
 ### What does the PC need?
 
-For Control Stroke: Windows 10 or 11 (64-bit), Bluetooth, and The Handy with firmware 4 or newer. MultiFunPlayer asks you to install the .NET 8 Desktop Runtime and Visual C++ 2019 first. For the others, check the project page.
+For Control Stroke: Windows 10 or 11 (64-bit), Bluetooth, and The Handy with firmware 4 or newer. MultiFunPlayer's page asks for the .NET 8 Desktop Runtime and Visual C++ 2019; its latest release also has a self-contained build. For the others, check the project page.
 
 ### How do you set up Control Stroke?
 
@@ -151,7 +164,17 @@ For Control Stroke: Windows 10 or 11 (64-bit), Bluetooth, and The Handy with fir
 
 - Connect in the app, choose a mode and press Play.
 
-The connection has [its own guide](https://controlstroke.github.io/guides/the-handy-bluetooth-pc.html). We have tested the app on the original Handy. We haven't tested it on later models.
+For the connection itself, see [The Handy over Bluetooth on a PC](https://controlstroke.github.io/guides/the-handy-bluetooth-pc.html).
+
+### What are the limits of Control Stroke?
+
+- It runs on Windows only. For macOS or Linux, look at Syncopathy.
+
+- It doesn't work with firmware 3.
+
+- We have tested it on the original Handy and not on later models.
+
+- The source code is closed. The three other programs in the table are open source.
 
 ## How to play funscripts on Windows without internet
 
@@ -270,7 +293,7 @@ Yes. In Control Stroke, a Windows app we make, a mode called AI Improviser creat
 
 ### How is it different from random strokes?
 
-The maker's [Random Stroker](https://intercom.help/ohdoki/en/articles/10684483), for firmware 4, plays random strokes within the speed and range you set, and has presets. Try it if variety is all you want. AI Improviser also takes your likes into account and can build a session up or down with a scenario.
+The maker's [Random Stroker](https://intercom.help/ohdoki/en/articles/10684483-how-to-use-random-stroker-fw-4), for firmware 4, plays random strokes within the speed and range you set, and has presets. Try it if variety is all you want. AI Improviser also takes your likes into account and can build a session up or down with a scenario.
 
 ### Can AI follow a video?
 

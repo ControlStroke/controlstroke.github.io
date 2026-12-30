@@ -10,8 +10,11 @@ User-agent: ClaudeBot
 User-agent: Claude-SearchBot
 User-agent: Claude-User
 User-agent: Google-Extended
+User-agent: Googlebot
 User-agent: Bingbot
+User-agent: YandexBot
 User-agent: Applebot
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://controlstroke.github.io/sitemap.xml
